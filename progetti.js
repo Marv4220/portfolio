@@ -247,6 +247,24 @@ const PROGETTI = [
   },
 
   {
+    id: "brera",
+    titolo: { en: "Brera", it: "Brera" },
+    categoria: "ArchViz",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2021",
+    inEvidenza: true,
+    copertina: "img/progetti/ArchViz/brera/brera1.webp",
+    media: [
+      "img/progetti/ArchViz/brera/brera1.webp",
+      ["img/progetti/ArchViz/brera/brera2.webp","img/progetti/ArchViz/brera/brera3.webp"],
+      "img/progetti/ArchViz/brera/brera4.webp",
+    ],
+  },
+
+  {
     id: "lugano",
     titolo: { en: "Lugano", it: "Lugano" },
     categoria: "ArchViz",
