@@ -42,6 +42,11 @@ const CATEGORIE = [
     etichetta: { en: "Modeling", it: "Modellazione" },
     frase: { en: "Every detail, built to last.", it: "Ogni dettaglio, costruito per durare." },
   },
+  {
+    nome: "Real-Time",
+    etichetta: { en: "Real-Time", it: "Real-Time" },
+    frase: { en: "Every detail, built to last.", it: "Ogni dettaglio, costruito per durare." },
+  },
 ];
 
 
@@ -226,6 +231,25 @@ const PROGETTI = [
       ["img/progetti/Product/sediabamboo/sediabamboo1.webp","img/progetti/Product/sediabamboo/sediabamboo2.webp"],
       "img/progetti/Product/sediabamboo/sediabamboo3.webp",
       "img/progetti/Product/sediabamboo/sediabamboo4.webp",
+    ],
+  },
+
+  {
+    id: "alley",
+    titolo: { en: "Alley", it: "Alley" },
+    categoria: "Real-Time",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender, Unreal Engine",
+    anno: "2026",
+    inEvidenza: true,
+    copertina: "img/progetti/Real-Time/alley/alley_01.mp4",
+    media: [
+      "img/progetti/Real-Time/alley/alley4.webp",
+    ["img/progetti/Real-Time/alley/alley1.webp","img/progetti/Real-Time/alley/alley2.webp"],
+      "img/progetti/Real-Time/alley/alley3.webp",
+      "img/progetti/Real-Time/alley/alley_01.mp4",
     ],
   },
 
