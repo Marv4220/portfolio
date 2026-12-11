@@ -306,6 +306,71 @@ const PROGETTI = [
   },
 
   {
+    id: "milano",
+    titolo: { en: "Milano", it: "Milano" },
+    categoria: "ArchViz",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2022",
+    inEvidenza: true,
+    copertina: "img/progetti/ArchViz/milano/milano1.webp",
+    media: [
+      ["img/progetti/ArchViz/milano/milano1.webp","img/progetti/ArchViz/milano/milano3.webp"],
+      "img/progetti/ArchViz/milano/milano2.webp",
+    ],
+  },
+
+  {
+    id: "nerviano",
+    titolo: { en: "Nerviano", it: "Nerviano" },
+    categoria: "ArchViz",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2022",
+    inEvidenza: true,
+    copertina: "img/progetti/ArchViz/nerviano/nerviano1.webp",
+    media: [
+      ["img/progetti/ArchViz/nerviano/nerviano1.webp","img/progetti/ArchViz/nerviano/nerviano2.webp"],
+    ],
+  },
+
+  {
+    id: "basile",
+    titolo: { en: "Basile", it: "Basile" },
+    categoria: "ArchViz",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2022",
+    inEvidenza: true,
+    copertina: "img/progetti/ArchViz/basile/basile1.webp",
+    media: [
+      ["img/progetti/ArchViz/basile/basile1.webp","img/progetti/ArchViz/basile/basile2.webp"],
+    ],
+  },
+
+  {
+    id: "marcon",
+    titolo: { en: "Marcon", it: "Marcon" },
+    categoria: "ArchViz",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2022",
+    inEvidenza: true,
+    copertina: "img/progetti/ArchViz/marcon/marcon1.webp",
+    media: [
+      "img/progetti/ArchViz/marcon/marcon1.webp",
+    ],
+  },
+
+  {
     id: "inter",
     titolo: { en: "Inter", it: "Inter" },
     categoria: "ArchViz",
@@ -319,6 +384,58 @@ const PROGETTI = [
     media: [
       ["img/progetti/ArchViz/inter/inter1.webp","img/progetti/ArchViz/inter/inter2.webp"],
       "img/progetti/ArchViz/inter/inter3.webp",
+    ],
+  },
+
+  {
+    id: "montgomery_model",
+    titolo: { en: "Montgomery", it: "Montgomery" },
+    categoria: "Modeling",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2026",
+    inEvidenza: true,
+    copertina: "img/progetti/Modeling/montgomery/Montgomery_Model_1.webp",
+    media: [
+      ["img/progetti/Modeling/montgomery/Montgomery_Model_1.webp","img/progetti/Modeling/montgomery/Montgomery_Model_2.webp"],
+      "img/progetti/Modeling/montgomery/Montgomery_Model_3.webp",
+      "img/progetti/Modeling/montgomery/Montgomery_Model_4.webp",
+    ],
+  },
+
+  {
+    id: "chapeau_model",
+    titolo: { en: "Chapeau", it: "Chapeau" },
+    categoria: "Modeling",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2026",
+    inEvidenza: true,
+    copertina: "img/progetti/Modeling/chapeau/Chapeau_Model_1.webp",
+    media: [
+      ["img/progetti/Modeling/chapeau/Chapeau_Model_3.webp","img/progetti/Modeling/chapeau/Chapeau_Model_2.webp"],
+      "img/progetti/Modeling/chapeau/Chapeau_Model_1.webp",
+    ],
+  },
+
+ {
+    id: "nuvola_model",
+    titolo: { en: "Nuvola", it: "Nuvola" },
+    categoria: "Modeling",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2026",
+    inEvidenza: true,
+    copertina: "img/progetti/Modeling/nuvola/Nuvola_Model_1.webp",
+    media: [
+      ["img/progetti/Modeling/nuvola/Nuvola_Model_1.webp","img/progetti/Modeling/nuvola/Nuvola_Model_2.webp"],
+      "img/progetti/Modeling/nuvola/Nuvola_Model_3.webp",
     ],
   },
 
