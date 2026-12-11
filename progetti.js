@@ -235,6 +235,24 @@ const PROGETTI = [
   },
 
   {
+    id: "suki",
+    titolo: { en: "Suki", it: "Suki" },
+    categoria: "Product Visualization",
+    frase: { en: "", it: "" },
+    testo: "",
+    cliente: { en: "", it: "" },
+    software: "Blender",
+    anno: "2026",
+    inEvidenza: false,
+    copertina: "img/progetti/Product/suki/Suki Loop.mp4",
+    media: [
+      ["img/progetti/Product/suki/suki4.webp","img/progetti/Product/suki/suki1.webp"],
+      "img/progetti/Product/suki/suki2.webp",
+      "img/progetti/Product/suki/Suki Loop.mp4",
+    ],
+  },
+
+  {
     id: "alley",
     titolo: { en: "Alley", it: "Alley" },
     categoria: "Real-Time",
@@ -298,10 +316,11 @@ const PROGETTI = [
     software: "3ds Max",
     anno: "2025",
     inEvidenza: true,
-    copertina: "img/progetti/ArchViz/lugano/lugano3.webp",
+    copertina: "img/progetti/ArchViz/lugano/lugano4.webp",
     media: [
       ["img/progetti/ArchViz/lugano/lugano1.webp","img/progetti/ArchViz/lugano/lugano2.webp"],
       "img/progetti/ArchViz/lugano/lugano3.webp",
+      "img/progetti/ArchViz/lugano/lugano4.webp",
     ],
   },
 
