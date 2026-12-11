@@ -44,6 +44,7 @@ const UI = {
     ilProgetto: 'The project', successivo: 'Next project', altriLavori: 'More',
     nonTrovato: 'Project not found', tornaLavori: 'Back to all work',
     pagine: 'Pages', social: 'Social', partitaIva: 'VAT',
+    precedente: 'Previous', seguente: 'Next',
   },
   it: {
     lavori: 'Lavori', servizi: 'Servizi', chiSono: 'Chi sono', contatti: 'Contatti',
@@ -55,6 +56,7 @@ const UI = {
     ilProgetto: 'Il progetto', successivo: 'Progetto successivo', altriLavori: 'Altri lavori',
     nonTrovato: 'Progetto non trovato', tornaLavori: 'Torna a tutti i lavori',
     pagine: 'Pagine', social: 'Social', partitaIva: 'P.IVA',
+    precedente: 'Precedente', seguente: 'Successiva',
   },
 };
 const ui = k => (UI[lingua] && UI[lingua][k]) || UI.en[k] || k;
@@ -752,7 +754,8 @@ if (menuBtn) {
   });
 }
 
-// Lightbox: clic su un'immagine di un progetto per ingrandirla
+// Lightbox: clic su un'immagine di un progetto per ingrandirla,
+// poi frecce (o tastiera / swipe) per scorrere tra le immagini come un carousel
 const lightbox = document.getElementById('lightbox');
 if (lightbox) {
   const bigImg = lightbox.querySelector('img');
@@ -762,10 +765,40 @@ if (lightbox) {
     closeBtn.setAttribute('aria-label', ui('chiudi'));
   }
 
-  document.querySelectorAll('.images img').forEach(img => {
+  const imgs = [...document.querySelectorAll('.images img')];
+  let current = 0;
+
+  // Frecce e contatore, creati qui così l'HTML resta invariato
+  const mkBtn = (cls, label, txt) => {
+    const b = document.createElement('button');
+    b.className = `lightbox-nav ${cls}`;
+    b.setAttribute('aria-label', label);
+    b.textContent = txt;
+    lightbox.appendChild(b);
+    return b;
+  };
+  const prevBtn = mkBtn('lightbox-prev', ui('precedente'), '←');
+  const nextBtn = mkBtn('lightbox-next', ui('seguente'), '→');
+  const counter = document.createElement('span');
+  counter.className = 'lightbox-counter';
+  lightbox.appendChild(counter);
+
+  const multi = imgs.length > 1;
+  prevBtn.hidden = nextBtn.hidden = counter.hidden = !multi;
+
+  const show = i => {
+    current = (i + imgs.length) % imgs.length;
+    const img = imgs[current];
+    bigImg.src = img.currentSrc || img.src;
+    bigImg.alt = img.alt;
+    counter.textContent = `${current + 1} / ${imgs.length}`;
+  };
+  const prev = () => show(current - 1);
+  const next = () => show(current + 1);
+
+  imgs.forEach((img, i) => {
     img.addEventListener('click', () => {
-      bigImg.src = img.src;
-      bigImg.alt = img.alt;
+      show(i);
       lightbox.hidden = false;
       document.body.style.overflow = 'hidden';
     });
@@ -777,8 +810,30 @@ if (lightbox) {
     document.body.style.overflow = '';
   };
 
+  prevBtn.addEventListener('click', e => { e.stopPropagation(); prev(); });
+  nextBtn.addEventListener('click', e => { e.stopPropagation(); next(); });
   lightbox.addEventListener('click', close);
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && !lightbox.hidden) close();
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (multi && e.key === 'ArrowLeft') prev();
+    else if (multi && e.key === 'ArrowRight') next();
+  });
+
+  // Swipe sul telefono
+  let startX = null, startY = 0;
+  lightbox.addEventListener('touchstart', e => {
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+  }, { passive: true });
+  lightbox.addEventListener('touchend', e => {
+    if (startX === null || !multi) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    const dy = e.changedTouches[0].clientY - startY;
+    startX = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+      e.preventDefault();             // evita che lo swipe chiuda la lightbox
+      dx < 0 ? next() : prev();
+    }
   });
 }

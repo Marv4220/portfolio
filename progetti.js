@@ -431,7 +431,7 @@ const PROGETTI = [
     cliente: { en: "", it: "" },
     software: "Blender",
     anno: "2026",
-    inEvidenza: true,
+    inEvidenza: false,
     copertina: "img/progetti/Modeling/nuvola/Nuvola_Model_1.webp",
     media: [
       ["img/progetti/Modeling/nuvola/Nuvola_Model_1.webp","img/progetti/Modeling/nuvola/Nuvola_Model_2.webp"],
