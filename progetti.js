@@ -45,7 +45,7 @@ const CATEGORIE = [
   {
     nome: "Real-Time",
     etichetta: { en: "Real-Time", it: "Real-Time" },
-    frase: { en: "Every detail, built to last.", it: "Ogni dettaglio, costruito per durare." },
+    frase: { en: "Don’t just look at it. Walk through it.", it: "Non limitarti a guardarlo. Attraversalo." },
   },
 ];
 
